@@ -9,7 +9,6 @@ This wiki provides detailed documentation on:
 - Dataset structure  
 - Parsing logic  
 - Analysis methods  
-- Visualizations  
 - Credits & FAQs  
 
 Use this wiki as a guide to understand how the project works internally.
